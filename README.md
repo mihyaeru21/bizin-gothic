@@ -58,6 +58,14 @@ pip install -r requirements.txt
 (& "C:\Program Files (x86)\FontForgeBuilds\bin\ffpython.exe" .\fontforge_script.py) -and (python3 .\fonttools_script.py)
 ```
 
+### Linux (for me)
+
+Discord, NerdFonts
+
+```
+fontforge -script fontforge_script.py --discord --nerd-font && python fonttools_script.py
+```
+
 ## ライセンス
 
 SIL Open Font License, Version 1.1 が適用され、個人・商用問わず利用可能です。
